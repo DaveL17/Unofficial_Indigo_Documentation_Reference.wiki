@@ -1,8 +1,7 @@
 ### Unofficial Indigo Documentation Reference
 
-This repo is an unsanctioned index for Indigo documentation.  Each link refers 
-back to the official Indigo documentation. This index is in no way associated with 
-Indigo Domotics.
+This repo is an unsanctioned index for Indigo documentation. Each link refers back to the official Indigo 
+documentation. This index is in no way associated with Indigo Domotics.
 
 ----
 Indigo Version  
