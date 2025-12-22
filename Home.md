@@ -6,7 +6,7 @@ documentation. This index is in no way associated with Indigo Domotics.
 ----
 #### Indigo Version  
 [Latest](https://github.com/DaveL17/Unofficial_Indigo_Documentation_Reference/wiki/latest)  
-[2025.1](https://github.com/DaveL17/Unofficial_Indigo_Documentation_Reference/wiki/2024.2_TOC)  
+[2025.1](https://github.com/DaveL17/Unofficial_Indigo_Documentation_Reference/wiki/2025.1_TOC)  
 [2024.2](https://github.com/DaveL17/Unofficial_Indigo_Documentation_Reference/wiki/2024.2_TOC)  
 [2024.1](https://github.com/DaveL17/Unofficial_Indigo_Documentation_Reference/wiki/2024.1_TOC)  
 [2023.2](https://github.com/DaveL17/Unofficial_Indigo_Documentation_Reference/wiki/2023.2_TOC)  
