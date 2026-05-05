@@ -6,7 +6,7 @@
 
 ----
 ##### [Actions](https://www.indigodomo.com/docs/overview#actions)
-- [Actions Class](https://www.indigodomo.com/docs/action_class)
+- [Actions Class](https://www.indigodomo.com/docs/action_group_class)
 - [Device Actions](https://www.indigodomo.com/docs/overview&#device_actions)
   - [Brand Specific Controls](https://www.indigodomo.com/docs/overview&#brand_specific_controls)
   - [Fan Speed Controls](https://www.indigodomo.com/docs/overview&#fan_speed_controls)
